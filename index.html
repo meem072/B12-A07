@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Service Directory</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./a05.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="./assets/logo.png" alt="Gov Logo">
+      <span>Emergency Service</span>
+    </div>
+    <div class="header-right">
+      <span class="hearts">❤️ 0</span>
+      <span class="coins">💰 100</span>
+      <button class="copy-btn">2 Copy</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <nav class="navbar">
+      <div class="nav-logo">
+       <img src="./assets/logo-dark.png" alt="Gov Logo">
+      </div>
+      <h1>Emergency Service Directory</h1>
+      <p>Government Emergency Services at Your Fingertip – A Project by Government of the People's Republic of Bangladesh</p>
+    </nav>
+    
+    <div class="container">
+      <!-- Emergency Cards -->
+      <div class="cards">
+        <div class="card">
+          <div class="icon">🚨</div>
+          <h3>National Health Service</h3>
+          <p>999</p>
+          <button class="copy">Copy</button>
+          <button class="call">Call</button>
+        </div>
+
+        <div class="card">
+          <div class="icon">👮</div>
+          <h3>Police</h3>
+          <p>999</p>
+          <button class="copy">Copy</button>
+          <button class="call">Call</button>
+        </div>
+
+        <div class="card">
+          <div class="icon">🚒</div>
+          <h3>Fire Service Number</h3>
+          <p>999</p>
+          <button class="copy">Copy</button>
+          <button class="call">Call</button>
+        </div>
+
+        <div class="card">
+          <div class="icon">🚑</div>
+          <h3>A</h3>
+          <p>1</p>
+          <button class="copy">Copy</button>
+          <button class="call">Call</button>
+        </div>
+
+        <div class="card">
+          <div class="icon">🚨</div>
+          <h3>W</h3>
+          <p>1</p>
+          <button class="copy">Copy</button>
+          <button class="call">Call</button>
+        </div>
+
+        <div class="card">
+          <div class="icon">🚨</div>
+          <h3>A</h3>
+          <p>1</p>
+          <button class="copy">Copy</button>
+          <button class="call">Call</button>
+        </div>
+      </div>
+
+      <!-- Call History -->
+      <aside class="history">
+        <div class="history-header">
+          <h3>Call History</h3>
+          <button id="clearHistory">Clear</button>
+        </div>
+        <ul id="historyList"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
